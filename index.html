@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Pet Ansiedade Zero - 7 Brinquedos Caseiros</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" as="style">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ========== BARRA LATERAL ========== -->
+    <nav class="sidebar" id="sidebar">
+        <div class="sidebar-header">
+            <div class="sidebar-logo-mark">
+                <div class="logo-glow"></div>
+                <span class="logo-icon">🐾</span>
+            </div>
+            <div>
+                <span class="sidebar-brand">Pet Ansiedade Zero</span>
+                <span class="sidebar-sub">Navegação</span>
+            </div>
+            <button class="sidebar-close-btn" id="sidebarCloseBtn" aria-label="Fechar menu">✕</button>
+        </div>
+        <div class="sidebar-divider"></div>
+        <ul class="sidebar-nav">
+            <li><a href="#inicio" class="nav-link active" data-section="inicio"><span class="nav-icon">🏠</span> Início</a></li>
+            <li><a href="#problema" class="nav-link" data-section="problema"><span class="nav-icon">😿</span> O Problema</a></li>
+            <li><a href="#solucoes" class="nav-link" data-section="solucoes"><span class="nav-icon">🎾</span> 7 Soluções</a></li>
+            <li><a href="#quiz" class="nav-link nav-link-highlight" data-section="quiz"><span class="nav-icon">🧩</span> Quiz do Pet</a></li>
+            <li><a href="#beneficios" class="nav-link" data-section="beneficios"><span class="nav-icon">✨</span> Benefícios</a></li>
+            <li><a href="#depoimentos" class="nav-link" data-section="depoimentos"><span class="nav-icon">💬</span> Depoimentos</a></li>
+            <li><a href="#oferta" class="nav-link nav-link-cta" data-section="oferta"><span class="nav-icon">🔥</span> Oferta Especial</a></li>
+            <li><a href="#faq" class="nav-link" data-section="faq"><span class="nav-icon">❓</span> FAQ</a></li>
+        </ul>
+        <div class="sidebar-footer">
+            <div class="urgency-box">
+                <span class="urgency-icon">⏰</span>
+                <span class="urgency-text">Oferta expira em:</span>
+                <span class="urgency-timer" id="sidebarTimer">04:59</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========== OVERLAY MOBILE ========== -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+
+    <!-- ========== BOTÃO HAMBURGER ========== -->
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menu">
+        <span class="hamburger-icon">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </span>
+    </button>
+
+    <!-- ========== HEADER ========== -->
+    <header class="top-header" id="topHeader">
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🐾</span>
+                <span class="logo-text">Pet <span class="logo-accent">Ansiedade Zero</span></span>
+            </div>
+            <div class="header-urgency">
+                <span class="urgency-label">⏰ Oferta por tempo limitado</span>
+                <span class="urgency-price">R$ 19,90</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========== 1. HERO ========== -->
+        <section class="hero" id="inicio">
+            <div class="hero-bg-pattern"></div>
+            <div class="hero-particles" id="heroParticles"></div>
+            
+            <!-- Badge de urgência -->
+            <div class="hero-urgency-banner">
+                <span class="urgency-pulse">🔥</span>
+                <span>Últimas 23 vagas com 70% de desconto!</span>
+                <div class="countdown" id="heroCountdown">
+                    <span class="countdown-item"><span class="countdown-value" id="hours">04</span><small>h</small></span>
+                    <span class="countdown-sep">:</span>
+                    <span class="countdown-item"><span class="countdown-value" id="minutes">59</span><small>m</small></span>
+                    <span class="countdown-sep">:</span>
+                    <span class="countdown-item"><span class="countdown-value" id="seconds">59</span><small>s</small></span>
+                </div>
+            </div>
+
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-badge-row">
+                        <span class="hero-badge"><span class="badge-dot"></span> Ebook Digital + Bônus Exclusivos</span>
+                    </div>
+                    <h1 class="hero-title">
+                        Seu Pet Destrói Tudo e Você Não Sabe o Que Fazer?
+                    </h1>
+                    <p class="hero-subtitle">
+                        Descubra <strong>7 brinquedos caseiros</strong> que acabam com a ansiedade do seu pet em até 7 dias - sem gastar fortunas em brinquedos caros que ele ignora!
+                    </p>
+                    
+                    <!-- Prova social -->
+                    <div class="social-proof">
+                        <div class="proof-avatars">
+                            <span class="avatar">🐕</span>
+                            <span class="avatar">🐈</span>
+                            <span class="avatar">🐕</span>
+                            <span class="avatar">🐈</span>
+                            <span class="avatar more">+2.340</span>
+                        </div>
+                        <p class="proof-text"><strong>2.340 tutores</strong> já transformaram a vida de seus pets</p>
+                    </div>
+
+                    <div class="hero-buttons">
+                        <a href="#oferta" class="btn btn-primary btn-lg pulse-btn">
+                            <span class="btn-icon">🎁</span>
+                            Quero Acabar com a Ansiedade do Meu Pet
+                        </a>
+                        <a href="#solucoes" class="btn btn-outline btn-lg">Ver os 7 Brinquedos →</a>
+                    </div>
+
+                    <!-- Garantia -->
+                    <div class="guarantee-mini">
+                        <span class="guarantee-icon">🛡️</span>
+                        <span>7 dias de garantia incondicional</span>
+                    </div>
+                </div>
+
+                <div class="hero-visual">
+                    <div class="hero-card-stack">
+                        <div class="hero-card card-1">
+                            <span class="card-emoji">🦴</span>
+                            <span class="card-text">Garrafa PET</span>
+                        </div>
+                        <div class="hero-card card-2">
+                            <span class="card-emoji">🧦</span>
+                            <span class="card-text">Meia Surpresa</span>
+                        </div>
+                        <div class="hero-card card-3">
+                            <span class="card-emoji">📦</span>
+                            <span class="card-text">Caça Tesouro</span>
+                        </div>
+                        <div class="hero-card card-4">
+                            <span class="card-emoji">🎾</span>
+                            <span class="card-text">Corda Caseira</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-scroll-indicator">
+                <span>Role para descobrir</span>
+                <div class="scroll-arrow"></div>
+            </div>
+        </section>
+
+        <!-- ========== 2. PROBLEMA ========== -->
+        <section class="section section-problem" id="problema">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag section-tag-orange"><span class="tag-glow"></span> Você Se Identifica?</span>
+                    <h2 class="section-title">Seu Pet Está Sofrendo e Você Talvez Não Perceba</h2>
+                </div>
+
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <div class="problem-icon">😿</div>
+                        <h3>Destruição Total</h3>
+                        <p>Móveis rasgados, sapatos mastigados, parede destruída... Seu pet parece um furacão quando fica sozinho.</p>
+                        <span class="problem-stat">87% dos pets ansiosos</span>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-icon">😰</div>
+                        <h3>Agitação Excessiva</h3>
+                        <p>Ele não para quieto, late sem parar, pula em visitas e parece nunca cansar. Você está exausto!</p>
+                        <span class="problem-stat">65% dos tutores relatam</span>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-icon">😢</div>
+                        <h3>Tédio Constante</h3>
+                        <p>Seu pet dorme o dia todo, não tem interesse em brincar e parece sempre desanimado.</p>
+                        <span class="problem-stat">72% dos pets entediados</span>
+                    </div>
+
+                    <div class="problem-card highlight">
+                        <div class="problem-icon">💰</div>
+                        <h3>Gastos Infinitos</h3>
+                        <p>Você compra brinquedos caros e ele só brinca por 5 minutos. Dinheiro jogado fora!</p>
+                        <span class="problem-stat">R$ 500+/mês em média</span>
+                    </div>
+                </div>
+
+                <!-- Alerta -->
+                <div class="alert-box">
+                    <span class="alert-icon">⚠️</span>
+                    <div class="alert-content">
+                        <strong>Atenção:</strong> A ansiedade não tratada pode causar problemas graves de saúde no seu pet, incluindo depressão, agressividade e doenças psicossomáticas.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 3. SOLUÇÕES ========== -->
+        <section class="section section-solutions" id="solucoes">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag section-tag-blue"><span class="tag-glow"></span> As 7 Soluções</span>
+                    <h2 class="section-title">Brinquedos Caseiros que Funcionam de Verdade</h2>
+                    <p class="section-subtitle">Materiais simples que você tem em casa = Pet feliz e cansado!</p>
+                </div>
+
+                <div class="solutions-grid">
+                    <div class="solution-card">
+                        <div class="solution-number">01</div>
+                        <div class="solution-icon">🥤</div>
+                        <h3>Garrafa PET com Ração</h3>
+                        <p>Faça pequenos furos em uma garrafa PET e coloque ração dentro. O pet vai brincar para liberar a comida.</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Fácil</span>
+                            <span class="tag-solution">5 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐⭐☆☆☆</div>
+                        </div>
+                    </div>
+
+                    <div class="solution-card">
+                        <div class="solution-number">02</div>
+                        <div class="solution-icon">🧻</div>
+                        <h3>Toalha com Petiscos</h3>
+                        <p>Esconda petiscos em uma toalha enrolada para estimular o instinto de caça.</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Fácil</span>
+                            <span class="tag-solution">3 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐☆☆☆☆</div>
+                        </div>
+                    </div>
+
+                    <div class="solution-card">
+                        <div class="solution-number">03</div>
+                        <div class="solution-icon">📦</div>
+                        <h3>Caixa Surpresa</h3>
+                        <p>Coloque petiscos dentro de uma caixa com papéis para o pet explorar.</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Médio</span>
+                            <span class="tag-solution">10 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐⭐⭐☆☆</div>
+                        </div>
+                    </div>
+
+                    <div class="solution-card">
+                        <div class="solution-number">04</div>
+                        <div class="solution-icon">🧦</div>
+                        <h3>Meia com Garrafa</h3>
+                        <p>Coloque uma garrafa dentro de uma meia e amarre. Barulho e diversão garantidos!</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Fácil</span>
+                            <span class="tag-solution">5 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐⭐☆☆☆</div>
+                        </div>
+                    </div>
+
+                    <div class="solution-card">
+                        <div class="solution-number">05</div>
+                        <div class="solution-icon">🗺️</div>
+                        <h3>Caça ao Tesouro</h3>
+                        <p>Esconda petiscos pela casa e deixe seu pet usar o faro para encontrar.</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Fácil</span>
+                            <span class="tag-solution">15 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐⭐☆☆☆</div>
+                        </div>
+                    </div>
+
+                    <div class="solution-card">
+                        <div class="solution-number">06</div>
+                        <div class="solution-icon">🪢</div>
+                        <h3>Corda Caseira</h3>
+                        <p>Trance tecidos velhos para criar uma corda de brincar resistente e divertida.</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Médio</span>
+                            <span class="tag-solution">20 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐⭐⭐☆☆</div>
+                        </div>
+                    </div>
+
+                    <div class="solution-card featured">
+                        <div class="solution-number">07</div>
+                        <div class="solution-icon">🥤</div>
+                        <h3>Copos Escondidos</h3>
+                        <p>Esconda petiscos sob copos e embaralhe. Desafio mental garantido!</p>
+                        <div class="solution-tags">
+                            <span class="tag-solution">Médio</span>
+                            <span class="tag-solution">10 min</span>
+                        </div>
+                        <div class="solution-difficulty">
+                            <span class="difficulty-label">Dificuldade:</span>
+                            <div class="difficulty-stars">⭐⭐⭐⭐☆</div>
+                        </div>
+                        <span class="featured-badge"> Mais Desafiador</span>
+                    </div>
+                </div>
+
+                <!-- CTA intermediário -->
+                <div class="cta-box">
+                    <h3>Quer Aprender o Passo a Passo Completo?</h3>
+                    <p>Cada brinquedo tem técnicas específicas para maximizar a diversão e o estímulo mental do seu pet.</p>
+                    <a href="#oferta" class="btn btn-primary btn-lg">Quero o Guia Completo</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 4. QUIZ ========== -->
+        <section class="section section-quiz" id="quiz">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag section-tag-purple"><span class="tag-glow"></span> Quiz Interativo</span>
+                    <h2 class="section-title">Qual é o Perfil do Seu Pet?</h2>
+                    <p class="section-subtitle">Descubra em 1 minuto qual brinquedo é ideal para o seu companheiro!</p>
+                </div>
+
+                <div class="quiz-container" id="quizContainer">
+                    <!-- Tela Inicial -->
+                    <div class="quiz-start" id="quizStart">
+                        <div class="quiz-start-icon">🐾</div>
+                        <h3>Quiz: Perfil do Seu Pet</h3>
+                        <p>5 perguntas • 1 minuto • Resultado personalizado</p>
+                        <button class="btn btn-primary btn-xl" id="quizStartBtn">Começar Quiz</button>
+                    </div>
+
+                    <!-- Perguntas -->
+                    <div class="quiz-question-area" id="quizQuestionArea" style="display:none;">
+                        <div class="quiz-progress-bar">
+                            <div class="quiz-progress-fill" id="quizProgressFill"></div>
+                        </div>
+                        <div class="quiz-question-counter" id="quizCounter">Pergunta 1 de 5</div>
+                        <div class="quiz-question-text" id="quizQuestionText"></div>
+                        <div class="quiz-options" id="quizOptions"></div>
+                    </div>
+
+                    <!-- Resultado -->
+                    <div class="quiz-result" id="quizResult" style="display:none;">
+                        <div class="quiz-result-icon" id="quizResultIcon"></div>
+                        <div class="quiz-result-label" id="quizResultLabel"></div>
+                        <h3 class="quiz-result-title" id="quizResultTitle"></h3>
+                        <p class="quiz-result-desc" id="quizResultDesc"></p>
+                        <div class="quiz-result-recommendation">
+                            <h4>🎁 Brinquedo Recomendado:</h4>
+                            <p id="quizRecommendation"></p>
+                        </div>
+                        <div class="quiz-result-actions">
+                            <button class="btn btn-primary" id="quizRetake">Refazer Quiz</button>
+                            <a href="#oferta" class="btn btn-outline">Quero o Guia Completo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 5. BENEFÍCIOS ========== -->
+        <section class="section section-benefits" id="beneficios">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag section-tag-green"><span class="tag-glow"></span> Por Que Funciona?</span>
+                    <h2 class="section-title">Resultados que Você Vai Ver em 7 Dias</h2>
+                </div>
+
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">😌</div>
+                        <h3>Pet Mais Calmo</h3>
+                        <p>Redução de até 80% nos comportamentos destrutivos em apenas uma semana.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🧠</div>
+                        <h3>Estímulo Mental</h3>
+                        <p>Brincadeiras que cansam mais que 1 hora de caminhada.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💰</div>
+                        <h3>Economia Real</h3>
+                        <p>Pare de gastar com brinquedos caros que duram 5 minutos.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">❤️</div>
+                        <h3>Vínculo Mais Forte</h3>
+                        <p>Mais momentos de diversão e conexão com seu pet.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🏠</div>
+                        <h3>Casa Preservada</h3>
+                        <p>Diga adeus aos móveis destruídos e sapatos mastigados.</p>
+                    </div>
+
+                    <div class="benefit-card">
+                        <div class="benefit-icon">😴</div>
+                        <h3>Noites Tranquilas</h3>
+                        <p>Pet cansado = pet que dorme a noite toda sem latir.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 6. DEPOIMENTOS ========== -->
+        <section class="section section-testimonials" id="depoimentos">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag section-tag-orange"><span class="tag-glow"></span> Prova Social</span>
+                    <h2 class="section-title">O Que os Tutores Estão Dizendo</h2>
+                </div>
+
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">👩</div>
+                            <div class="testimonial-info">
+                                <strong>Mariana S.</strong>
+                                <span class="testimonial-pet">Tutora da Luna (Golden)</span>
+                            </div>
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"Minha Luna destruía tudo quando ficava sozinha. Em 3 dias aplicando as técnicas, ela mudou completamente! Hoje passa horas brincando com a garrafa PET."</p>
+                        <span class="testimonial-result">✅ Resultado em 3 dias</span>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">👨</div>
+                            <div class="testimonial-info">
+                                <strong>Carlos M.</strong>
+                                <span class="testimonial-pet">Tutor do Thor (Vira-lata)</span>
+                            </div>
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"Gastava R$ 300 por mês em brinquedos que ele ignorava. Com R$ 19,90 resolvi o problema! Melhor investimento que já fiz."</p>
+                        <span class="testimonial-result">✅ Economizou R$ 3.600/ano</span>
+                    </div>
+
+                    <div class="testimonial-card">
+                        <div class="testimonial-header">
+                            <div class="testimonial-avatar">👩</div>
+                            <div class="testimonial-info">
+                                <strong>Fernanda L.</strong>
+                                <span class="testimonial-pet">Tutora da Mia (Gata)</span>
+                            </div>
+                            <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                        </div>
+                        <p>"Funciona para gatos também! A Mia era super agitada e agora tem brincadeiras que a mantêm ocupada. Recomendo demais!"</p>
+                        <span class="testimonial-result">✅ Funciona para cães e gatos</span>
+                    </div>
+                </div>
+
+                <!-- Números -->
+                <div class="stats-box">
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="2340">0</span>
+                        <span class="stat-label">Tutores Satisfeitos</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="96">0</span><span class="stat-percent">%</span>
+                        <span class="stat-label">Recomendam</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-count="7">0</span>
+                        <span class="stat-label">Dias Média</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 7. OFERTA ========== -->
+        <section class="section section-offer" id="oferta">
+            <div class="offer-bg-pattern"></div>
+            <div class="container">
+                <div class="offer-container">
+                    <!-- Badge de urgência -->
+                    <div class="offer-urgency">
+                        <span class="urgency-fire">🔥</span>
+                        <span class="urgency-text">OFERTA POR TEMPO LIMITADO</span>
+                        <span class="urgency-fire">🔥</span>
+                    </div>
+
+                    <div class="offer-header">
+                        <h2 class="offer-title">Transforme a Vida do Seu Pet Hoje!</h2>
+                        <p class="offer-subtitle">Ebook completo + Bônus exclusivos por um preço especial</p>
+                    </div>
+
+                    <!-- Preço -->
+                    <div class="offer-price-box">
+                        <div class="price-old">
+                            <span class="price-label">De</span>
+                            <span class="price-value">R$ 67,00</span>
+                        </div>
+                        <div class="price-new">
+                            <span class="price-label">Por apenas</span>
+                            <div class="price-main">
+                                <span class="price-currency">R$</span>
+                                <span class="price-value">19,90</span>
+                            </div>
+                            <span class="price-installment">ou 3x de R$ 6,97 no cartão</span>
+                        </div>
+                        <div class="price-discount">
+                            <span class="discount-badge">70% OFF</span>
+                            <span class="discount-text">Você economiza R$ 47,10</span>
+                        </div>
+                    </div>
+
+                    <!-- O que inclui -->
+                    <div class="offer-includes">
+                        <h3>Você Recebe:</h3>
+                        <ul class="includes-list">
+                            <li><span class="check">✓</span> Ebook "7 Brinquedos Caseiros" (PDF)</li>
+                            <li><span class="check">✓</span> Passo a passo ilustrado de cada brinquedo</li>
+                            <li><span class="check">✓</span> Lista de materiais necessários</li>
+                            <li><span class="check">✓</span> Dicas de segurança</li>
+                            <li><span class="check">✓</span> Tabela de dificuldade e tempo</li>
+                            <li><span class="check bonus">🎁 BÔNUS 1:</span> Guia de Enriquecimento Ambiental</li>
+                            <li><span class="check bonus">🎁 BÔNUS 2:</span> Planner de Atividades Semanais</li>
+                            <li><span class="check bonus">🎁 BÔNUS 3:</span> Acesso ao Grupo VIP no Telegram</li>
+                        </ul>
+                    </div>
+
+                    <!-- Garantia -->
+                    <div class="offer-guarantee">
+                        <div class="guarantee-badge">
+                            <span class="guarantee-icon">🛡️</span>
+                            <span class="guarantee-days">7 DIAS</span>
+                        </div>
+                        <div class="guarantee-text">
+                            <strong>Garantia Incondicional</strong>
+                            <p>Se em 7 dias você não ver resultados, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia!</p>
+                        </div>
+                    </div>
+
+                    <!-- Botão CTA -->
+                    <button class="btn btn-cta btn-xl pulse-btn" id="btnComprar">
+                        <span class="btn-cta-text">SIM! Quero Acabar com a Ansiedade do Meu Pet</span>
+                        <span class="btn-cta-sub">Acesso imediato • Pagamento seguro</span>
+                    </button>
+
+                    <!-- Escassez -->
+                    <div class="scarcity-box">
+                        <div class="scarcity-progress">
+                            <div class="scarcity-bar" style="width: 77%"></div>
+                        </div>
+                        <p class="scarcity-text">⚡ <strong>23 de 100 vagas</strong> já foram preenchidas</p>
+                        <p class="scarcity-urgency">Restam apenas <strong>77 vagas</strong> com este preço!</p>
+                    </div>
+
+                    <!-- Formas de pagamento -->
+                    <div class="payment-methods">
+                        <span class="payment-label">Pagamento seguro via:</span>
+                        <div class="payment-icons">
+                            <span class="payment-icon">💳</span>
+                            <span class="payment-icon">🏦</span>
+                            <span class="payment-icon">📱</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 8. FAQ ========== -->
+        <section class="section section-faq" id="faq">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag section-tag-blue"><span class="tag-glow"></span> FAQ</span>
+                    <h2 class="section-title">Perguntas Frequentes</h2>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Funciona para gatos também?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Embora o foco seja em cães, a maioria dos brinquedos funciona perfeitamente para gatos. Inclusive, temos uma aluna que adaptou todas as brincadeiras para sua gata Mia com excelentes resultados!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Preciso comprar materiais caros?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Não! A ideia é justamente usar materiais que você já tem em casa: garrafas PET, meias velhas, toalhas, caixas de papelão, tecidos. O investimento é quase zero!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Em quanto tempo vejo resultados?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>A maioria dos tutores relata mudanças significativas em 3 a 7 dias. Alguns pets respondem já no primeiro dia! Depende do nível de ansiedade do seu pet.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Como recebo o ebook?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Imediatamente após a confirmação do pagamento, você recebe um e-mail com o link para download do PDF e acesso aos bônus. É tudo digital e imediato!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>E se não funcionar com meu pet?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Você tem 7 dias de garantia incondicional. Se não funcionar, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso!</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>Posso parcelar?</span>
+                            <span class="faq-toggle">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Sim! Você pode parcelar em até 3x de R$ 6,97 no cartão de crédito, ou pagar à vista no PIX com 5% de desconto adicional.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 9. CTA FINAL ========== -->
+        <section class="section section-cta-final">
+            <div class="container">
+                <div class="cta-final-box">
+                    <h2>Não Deixe Seu Pet Sofrer Mais Um Dia</h2>
+                    <p>Cada dia de ansiedade é um dia de sofrimento para ele e estresse para você. A solução está a um clique de distância.</p>
+                    
+                    <div class="cta-final-price">
+                        <span class="price-tag">Apenas R$ 19,90</span>
+                        <span class="price-compare">Menos que uma pizza!</span>
+                    </div>
+
+                    <button class="btn btn-cta btn-xl pulse-btn" onclick="document.getElementById('oferta').scrollIntoView({behavior: 'smooth'})">
+                        Quero Transformar a Vida do Meu Pet
+                    </button>
+
+                    <p class="cta-final-guarantee">🛡️ Garantia de 7 dias • Acesso imediato • Pagamento seguro</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========== RODAPÉ ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">🐾</span>
+                        <span class="logo-text">Pet Ansiedade Zero</span>
+                    </div>
+                    <p>Transformando a vida de pets e tutores desde 2024.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Links Rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Início</a></li>
+                        <li><a href="#solucoes">Soluções</a></li>
+                        <li><a href="#quiz">Quiz</a></li>
+                        <li><a href="#oferta">Oferta</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>📧 suporte@petansiedadezero.com.br</li>
+                        <li>📱 @petansiedadezero</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Pet Ansiedade Zero. Todos os direitos reservados.</p>
+                <p class="disclaimer">Este site não tem vínculo com o Facebook, Instagram ou Google.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
